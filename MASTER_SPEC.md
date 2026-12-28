@@ -27,6 +27,7 @@
 10. [Phase 6 (Sandbox 6) — Forza-Grade Binaural HRTF, Pitch-Synchronous Granular BMW M3 & Wind-Coupled Audio Engine](#10-phase-6-sandbox-6--forza-grade-binaural-hrtf-pitch-synchronous-granular-bmw-m3--wind-coupled-audio-engine)
 11. [Phase 7 — Vertical Slice Merge, 15-Minute Thermal Burn, High-Stakes Mode, AFME 2.0 / Mali Scalability & APK Export](#11-phase-7--vertical-slice-merge-15-minute-thermal-burn-high-stakes-mode-afme-20--mali-scalability--apk-export)
 12. [Complete Measured 60-Item Asset Inventory, Storage Budget, Polycount/Tag Audit, CC0 Pipelines & Open-Source Research Vault](#12-complete-measured-60-item-asset-inventory-storage-budget-polycounttag-audit-cc0-pipelines--open-source-research-vault)
+13. [Phase RT-R&D — Mobile Hybrid Path Tracing (Optional Hardware RT Tier)](#13-phase-rt-rd--mobile-hybrid-path-tracing-optional-hardware-rt-tier)
 
 ---
 
@@ -151,6 +152,7 @@
 | **Phase 5** | **Sandbox 5:** 6-Axis Infinite Biomes, 3D Cafes, Wildlife & Discovery Journal | **QUEUED** | Full 6-axis infinite biome matrix (`2.5–6.0 km` persistence); animated cliff waterfalls, ravine bridges, cliff tunnels, curve chevrons, cat's-eye studs, ambient wildlife; Global Iconic Seasonal Flora Registry (`40+` looks, 6 `PENDING_MANUAL_PACK` exotic hero slots); 3 built 3D Scenic Stops (Alpine Timber Cafe, Panoramic Overlook Deck, Waterfall Sanctuary) every `2.5–5.5 km` (`12m×28m` bays) + `250 m` clues + `150 m` signs + "Park & Enjoy View" photo/scrubber mode + persistent `X / 16` `JOURNAL` with 3/6/10/14 unlocks. **Gate:** Seamless 10+ km multi-biome run, cafe stops & journal verified live. |
 | **Phase 6** | **Sandbox 6:** Forza-Grade Binaural & Procedural Audio | **QUEUED** | FMOD Studio ARM64 Binaural HRTF (Steam Audio sandbox-only), master compressor, 3 buses + mute + auto-ducking; pitch-synchronous granular BMW M3 dyno synthesis (ACC/DCC, split hood/exhaust emitters, overrun burble, shift drops, cockpit filter, Doppler); allocation-free canyon/tunnel acoustic raycast reverb; 5+ wind states, shivering trees & clapping leaves (`12` max on 8 Elite / `4` on mid-range), 3-layer multi-surface rain, `t = d/343 s` delayed multi-stage thunder + haptics, waterfalls, birdsong/crickets, surface tires/scrapes/thuds, persistent phone music player (`user://`). **Gate:** Zero buzzing/chipmunking, live headphone HRTF verified. |
 | **Phase 7** | Vertical Slice Merge, 15-Min Thermal Burn, High-Stakes Mode, AFME 2.0 & APK Export | **QUEUED** | Merge Sandboxes 1–6 into `scenes/main/main.tscn`; 15-min Snapdragon 8 Elite thermal burn (`<= 14.5 ms` GPU); optional **AFME 2.0** 120 Hz hardware frame-gen & mid-range/Mali scalability preset; optional toggleable High-Stakes Mode (oncoming AI traffic, sudden deer/wildlife crossings with real physics consequences, scenic gas/cafe stops, brief slow-mo focus); native Android ARM64 APK export via GABE / GitHub Actions. |
+| **Phase RT-R&D** | **Optional Parallel Track:** Mobile Hybrid Path Tracing (`scenes/sandboxes/sandbox_rt_probe.tscn` -> RT Bubble) | **QUEUED (Non-Blocking)** | Optional **Hardware Ray Tracing / Hybrid Path-Tracing Tier** (Payback 3–style toggleable preset) inside **standard Godot 4.8** (no full engine fork). **Tier 1:** Native Vulkan `RenderingDevice` ray-tracing / ray-query APIs + `CompositorEffect` + GLSL compute shaders. **Tier 2:** Lightweight cloud-compiled Android `arm64-v8a` C++ GDExtension `.so` in `addons/` only where GDScript cannot keep up with BLAS/TLAS updates, BVH culling, or temporal denoising. Does **NOT** derail Phase 1. Broken into **Step RT-0** (toolchain + device probe), **Step RT-1** (static RT Bubble proof), and **Step RT-2** (floating-origin integration + denoiser + toggle + DRS). See **Section 13**. |
 
 ---
 
@@ -614,3 +616,40 @@ Combine **12–15 real 3D tree silhouettes** (with separated bark + leaf materia
   * **Rendering & GI:** SIGGRAPH Advances in Real-Time Rendering (`advances.realtimerendering.com`: Doom Eternal, id Tech 8, Ghost of Tsushima, Assassin's Creed Shadows); Qualcomm SGSR 2.0 (official GLSL); Radiance Cascades; Juan Linietsky (`reduz`) GPU-Driven Renderer Gist (`gist.github.com/reduz`); Godot Asset Library #5657 (`RayTracingCompositorEffect` + edge-stopping A-Trous denoiser); Arboria Engine (Virtualized Geometry / Meshlets for Godot 4); `TheAenema/Godot-Six-Way-Volumetric-Shader` & `vladyna/godot-volume-fog`; Concurrent Binary Trees (CBT) SIGGRAPH 2025.
   * **Physics & Vegetation:** Pacejka Magic Formula open-source tire equations; GeVP (Godot Engine Vehicle Physics) & VitaVehicle (GitHub); Sucker Punch GDC Talk (*Procedural Grass in Ghost of Tsushima*); Inigo Quilez analytical derivative-warped noise erosion math.
   * **Audio:** FMOD Studio Godot ARM64 GDExtension; Bungee Engine Audio (Godot Asset Library #5443); Jonas-Hack `Granular-Synthesis-for-Engine-Audio`; AngeTheGreat `engine-sim`.
+
+---
+
+## 13. Phase RT-R&D — Mobile Hybrid Path Tracing (Optional Hardware RT Tier)
+
+*(Dedicated parallel, non-blocking R&D track inspired by Payback 3's mobile path-tracing toggle. Runs alongside the unified 8-phase roadmap and does **NOT** delay or rewrite Phase 1.)*
+
+### 13.1 Two-Tier Architecture Lock (Standard Godot 4.8 — No Full Engine Fork)
+* **Hard Engine Compatibility Rule:** Do **NOT** fork or recompile the entire Godot 4.8 engine unless strictly proven impossible otherwise. Live playtesting MUST remain 100% compatible with the standard **Godot 4.8 Android editor**.
+* **Tier 1 (Primary — Pure Godot 4.8 + Vulkan Compute):**
+  * Use Godot 4.8's native Vulkan `RenderingDevice` ray-tracing / ray-query APIs paired with a drop-in **`CompositorEffect`** and **GLSL compute shaders**.
+  * Runs directly inside standard Godot 4.8 Android without custom engine binaries.
+* **Tier 2 (Native Acceleration — Lightweight Cloud-Compiled GDExtension):**
+  * Use the Linux cloud workspace to cross-compile a lightweight C++ **GDExtension** targeting Android **`arm64-v8a`** (`.so` shipped cleanly inside `addons/`) **ONLY** where GDScript cannot handle per-frame BLAS/TLAS updates, BVH culling, or temporal denoising within budget.
+
+### 13.2 Mobile Budget, RT Bubble & Payback 3–Style Guardrails
+* **Baseline First:** The existing Mobile Vulkan rasterization + shader stack remains the **default baseline** targeting the **`14.5 ms` GPU budget** (`60 FPS`, `2.2 ms` thermal margin) on Snapdragon 8 Elite / Adreno 830.
+* **Toggleable Graphics Preset:** Expose hardware RT / path tracing strictly as an optional user-selectable preset (**`"Hybrid RT"`** / **`"Path Traced Reflections & 1-Bounce GI"`**) with **Dynamic Resolution Scaling (DRS)** support (paired with SGSR 2.0 once active in Phase 2).
+* **Mandatory "RT Bubble" Acceleration Structure:** Restrict the TLAS strictly to **geometry and light sources within a tight radius around the camera/car** (nearest active road slice, hero car, nearby barriers/cliff faces/hero trees) rather than indexing the entire infinite mountain highway. Prevents BLAS/TLAS rebuild spikes and keeps Adreno memory footprint bounded.
+* **Strict Runtime Vulkan Capability Check & Clean Fallback:**
+  * Query Vulkan ray-query / RT extension support (`VK_KHR_ray_query` / acceleration structure support) at runtime before initializing the RT `CompositorEffect` or GDExtension path.
+  * If unsupported on the device, or if FPS/thermals drop below safe thresholds, **fall back cleanly to the standard Mobile raster shaders with zero crashes**.
+* **No Stubs / Live Hardware Gate:** Every RT shader, probe, and `.so` milestone must ship real working code (zero placeholder stubs or fake checkboxes) and be verified on real Android hardware via **screenshot + `PerfHUD` ms timing + debugger log feedback**.
+
+### 13.3 Step-by-Step `Phase RT-R&D` Milestones (Non-Blocking)
+* **Step RT-0 — Toolchain & Device Probe:**
+  * Verify whether the cloud Linux workspace has **Android NDK**, **`scons` / `CMake`**, **`clang`**, and **`godot-cpp`** ready for Android `arm64-v8a` cross-compilation (installing any missing packages cleanly when RT-0 executes).
+  * Build a minimal standalone Godot 4.8 diagnostic scene (`scenes/sandboxes/sandbox_rt_probe.tscn`) to query and log the exact Vulkan ray-tracing / ray-query capabilities exposed by Snapdragon 8 Elite / Adreno 830 inside the standard Godot 4.8 Android editor.
+  * **Pass Gate:** Clear capability report from real device screenshot + debugger log confirming Tier 1 availability and whether Tier 2 GDExtension is needed.
+* **Step RT-1 — Static RT Bubble Proof:**
+  * Minimal `CompositorEffect` + GLSL compute shader proving **1-bounce reflections and/or hard/soft RT shadows** on a single static test road chunk inside an isolated RT Bubble, reporting live RT pass **`ms` timing in `PerfHUD`**.
+  * **Pass Gate:** Verified live on Android hardware via screenshot + `PerfHUD` GPU ms + clean debugger log (`0` red errors).
+* **Step RT-2 — Dynamic Road Integration & Temporal Denoiser:**
+  * Hook the RT Bubble TLAS updater into the **floating-origin (`500 m` XZ)** chunk streamer (recycling expired chunks cleanly, compiling a lightweight `arm64-v8a` GDExtension `.so` only if profiling proves GDScript is the bottleneck).
+  * Add **temporal reprojection / edge-stopping denoising**, wire the in-game **`"Hybrid RT"` / `"Path Traced Reflections & 1-Bounce GI"`** toggle + **DRS**, and enforce automatic fallback on thermal/FPS drops.
+  * **Pass Gate:** Stable live on-device driving run with screenshot + `PerfHUD` ms + thermal check + debugger log verification.
+

@@ -20,6 +20,7 @@
 12. [Continuous Reality & Optimization R&D Mandate](#12-continuous-reality--optimization-rd-mandate)
 13. [Ask Before Guessing (Anti-Confusion & 1-to-1 Realism Lock)](#13-ask-before-guessing-anti-confusion--1-to-1-realism-lock)
 14. [Python Audits != Live Android Verification (On-Device Truth Gate)](#14-python-audits--live-android-verification-on-device-truth-gate)
+15. [Optional Hardware Ray Tracing / Hybrid Path-Tracing Governance (`Phase RT-R&D`)](#15-optional-hardware-ray-tracing--hybrid-path-tracing-governance-phase-rt-rd)
 
 ---
 
@@ -157,7 +158,7 @@ Every `.gd`, `.gdshader`, `.tscn`, and `.tres` file MUST pass ALL static checks 
    * **`HIGHLAND_VALLEY`** overrides `FLAT_VALLEY`; AASHTO **`FAST_SWEEPER`** overrides sterile `STRAIGHT`.
    * **`~25–35%` intermittent danger guardrails** override continuous guardrails.
    * **`TAA OFF` + `MSAA 2x`** overrides TAA; **Qualcomm SGSR 2.0** overrides blurry DRS.
-   * **Zero-PC 2-Track Path-Tracing Gate** (Adreno BLAS/TLAS probe -> Track A Hardware RT vs. Track B Compute Radiance Cascades/`SSRT_GI`) governs Phase 2B.
+   * **Zero-PC 2-Track Path-Tracing Gate** (Adreno BLAS/TLAS probe -> Track A Hardware RT vs. Track B Compute Radiance Cascades/`SSRT_GI`) governs Phase 2B, complemented by the parallel optional **`Phase RT-R&D`** track (Rule 15) inside standard Godot 4.8 (no full engine fork; optional Android `arm64-v8a` GDExtension `.so` only where GDScript cannot meet per-frame BLAS/TLAS, BVH culling, or denoiser budgets).
    * Jolt 4-Raycast `RigidBody3D` + Pacejka overrides `VehicleBody3D` & Rapier.
 
 ---
@@ -197,3 +198,22 @@ Whenever any requirement is ambiguous, conflicts with an earlier note, lacks exa
 ## 14. Python Audits != Live Android Verification (On-Device Truth Gate)
 
 Static Python hygiene audits, math proofs, and 500-station winding/clearance tests are **Step 1 pre-flight checks ONLY**—they NEVER prove how Godot 4.8 Android compiles, renders, or performs on real Adreno 830 silicon. A sandbox or phase is **NEVER** marked "passed," "fixed," or "complete" until live-verified by the user on Godot 4.8 Android with **0 red errors**, real **FPS / GPU ms** confirmation, and real visual/driving sign-off.
+
+---
+
+## 15. Optional Hardware Ray Tracing / Hybrid Path-Tracing Governance (`Phase RT-R&D`)
+
+1. **Stay Inside Standard Godot 4.8 (No Full Engine Fork):**
+   * Do **NOT** fork or recompile the entire Godot 4.8 engine unless strictly proven impossible otherwise—live playtesting MUST continue working inside the standard Godot 4.8 Android editor.
+   * **Tier 1 (Primary):** Use Godot 4.8's native Vulkan `RenderingDevice` ray-tracing / ray-query APIs paired with a drop-in `CompositorEffect` and GLSL compute shaders.
+   * **Tier 2 (Native Acceleration):** Cross-compile a lightweight C++ **GDExtension** targeting Android `arm64-v8a` (`.so` inside `addons/`) from the cloud Linux workspace **ONLY** where GDScript cannot handle per-frame BLAS/TLAS updates, BVH culling, or temporal denoising fast enough.
+2. **Mobile Budget & Payback 3–Style Guardrails (Snapdragon 8 Elite / Adreno TBDR):**
+   * The existing rasterization + shader stack remains the **default baseline** targeting the **`14.5 ms` GPU budget** (`60 FPS`).
+   * Hardware RT / path tracing is strictly an **optional, toggleable graphics preset** (`"Hybrid RT"` / `"Path Traced Reflections & 1-Bounce GI"`) with **Dynamic Resolution Scaling (DRS)** support (paired with SGSR 2.0 once active in Phase 2).
+   * **Mandatory "RT Bubble" Acceleration Structure:** ONLY geometry and light sources within a tight radius around the camera/car enter the TLAS—never the entire infinite mountain road—to prevent frame-time and memory spikes.
+   * **Strict Runtime Vulkan Capability Check & Clean Fallback:** Query Vulkan ray-query / RT extension support at runtime. If unavailable, or if FPS/thermals drop below safe thresholds, **fall back cleanly to standard Mobile raster shaders without crashing**.
+3. **Zero Placeholder Stubs & Real Android Proof Gate:**
+   * Zero fake checkboxes, dummy toggles, or stubbed `.so`/compute passes. Every shader/extension milestone in `Phase RT-R&D` (`RT-0`, `RT-1`, `RT-2`) MUST be verified on real Android hardware via **screenshot + `PerfHUD` ms timing + debugger log feedback** before being marked passing.
+4. **Milestone Isolation (Do Not Derail Phase 1):**
+   * `Phase RT-R&D` runs as a **non-blocking parallel R&D track** (`Step RT-0 -> RT-1 -> RT-2`). NEVER delay, block, or rewrite Phase 1 (terrain & infinite AASHTO clothoid roads) for ray tracing.
+

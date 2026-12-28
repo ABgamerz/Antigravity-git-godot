@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0",
+  "attribution": "Assets powered by Poly Haven (CC0) and AmbientCG (CC0)",
+  "total_downloaded_mb": 1677.98,
+  "banned_excluded": [
+    "syferfontein_0d_clear_puresky",
+    "syferfontein_1d_clear_puresky",
+    "kloofendal_43d_clear_puresky",
+    "stone_01",
+    "rock_07",
+    "rock_09",
+    "fir_sapling",
+    "pine_sapling_small",
+    "bmw_m4"
+  ],
+  "assets": [
+    {
+      "id": "kloofendal_misty_morning_puresky",
+      "type": "hdri",
+      "bucket": "dawn_mist",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/kloofendal_misty_morning_puresky_4k.hdr",
+      "bytes": 12659983,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "qwantani_dawn_puresky",
+      "type": "hdri",
+      "bucket": "dawn_mist",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/qwantani_dawn_puresky_4k.hdr",
+      "bytes": 16973138,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "qwantani_afternoon_puresky",
+      "type": "hdri",
+      "bucket": "day_sun_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/qwantani_afternoon_puresky_4k.hdr",
+      "bytes": 17665729,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "kloofendal_48d_partly_cloudy_puresky",
+      "type": "hdri",
+      "bucket": "day_sun_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+      "bytes": 20674857,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "qwantani_sunset_puresky",
+      "type": "hdri",
+      "bucket": "sunset_golden_rays",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/qwantani_sunset_puresky_4k.hdr",
+      "bytes": 16890545,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "belfast_sunset_puresky",
+      "type": "hdri",
+      "bucket": "sunset_golden_rays",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/belfast_sunset_puresky_4k.hdr",
+      "bytes": 17420114,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "overcast_soil_puresky",
+      "type": "hdri",
+      "bucket": "storm_dense_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/overcast_soil_puresky_4k.hdr",
+      "bytes": 16949123,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "kloofendal_overcast_puresky",
+      "type": "hdri",
+      "bucket": "storm_dense_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/kloofendal_overcast_puresky_4k.hdr",
+      "bytes": 16953534,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "wasteland_clouds_puresky",
+      "type": "hdri",
+      "bucket": "storm_dense_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/wasteland_clouds_puresky_4k.hdr",
+      "bytes": 17626631,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "approaching_storm",
+      "type": "hdri",
+      "bucket": "storm_dense_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/approaching_storm_4k.hdr",
+      "bytes": 25555644,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "qwantani_dusk_2_puresky",
+      "type": "hdri",
+      "bucket": "twilight_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/qwantani_dusk_2_puresky_4k.hdr",
+      "bytes": 17976514,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "qwantani_night_puresky",
+      "type": "hdri",
+      "bucket": "twilight_clouds",
+      "source": "polyhaven_cc0",
+      "path": "assets/hdri/qwantani_night_puresky_4k.hdr",
+      "bytes": 21221482,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "asphalt_02",
+      "type": "pbr_texture",
+      "role": "road_asphalt",
+      "res": "4k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/asphalt_02/asphalt_02_Diffuse_4k.jpg",
+        "nor_gl": "assets/textures/polyhaven/asphalt_02/asphalt_02_nor_gl_4k.png",
+        "Rough": "assets/textures/polyhaven/asphalt_02/asphalt_02_Rough_4k.png",
+        "AO": "assets/textures/polyhaven/asphalt_02/asphalt_02_AO_4k.png",
+        "Displacement": "assets/textures/polyhaven/asphalt_02/asphalt_02_Displacement_4k.png"
+      },
+      "bytes": 100997463,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "asphalt_07",
+      "type": "pbr_texture",
+      "role": "road_asphalt_worn",
+      "res": "4k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/asphalt_07/asphalt_07_Diffuse_4k.jpg",
+        "nor_gl": "assets/textures/polyhaven/asphalt_07/asphalt_07_nor_gl_4k.png",
+        "Rough": "assets/textures/polyhaven/asphalt_07/asphalt_07_Rough_4k.png",
+        "AO": "assets/textures/polyhaven/asphalt_07/asphalt_07_AO_4k.png",
+        "Displacement": "assets/textures/polyhaven/asphalt_07/asphalt_07_Displacement_4k.png"
+      },
+      "bytes": 191486103,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "asphalt_snow",
+      "type": "pbr_texture",
+      "role": "road_asphalt_snow",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/asphalt_snow/asphalt_snow_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/asphalt_snow/asphalt_snow_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/asphalt_snow/asphalt_snow_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/asphalt_snow/asphalt_snow_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/asphalt_snow/asphalt_snow_Displacement_2k.png"
+      },
+      "bytes": 59887014,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "gravel_stones",
+      "type": "pbr_texture",
+      "role": "road_gravel",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/gravel_stones/gravel_stones_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/gravel_stones/gravel_stones_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/gravel_stones/gravel_stones_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/gravel_stones/gravel_stones_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/gravel_stones/gravel_stones_Displacement_2k.png"
+      },
+      "bytes": 51719628,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "forest_ground_04",
+      "type": "pbr_texture",
+      "role": "ground_spring_summer",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/forest_ground_04/forest_ground_04_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/forest_ground_04/forest_ground_04_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/forest_ground_04/forest_ground_04_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/forest_ground_04/forest_ground_04_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/forest_ground_04/forest_ground_04_Displacement_2k.png"
+      },
+      "bytes": 27256288,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "grass_path_2",
+      "type": "pbr_texture",
+      "role": "ground_grass",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/grass_path_2/grass_path_2_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/grass_path_2/grass_path_2_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/grass_path_2/grass_path_2_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/grass_path_2/grass_path_2_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/grass_path_2/grass_path_2_Displacement_2k.png"
+      },
+      "bytes": 22624071,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "forest_leaves_02",
+      "type": "pbr_texture",
+      "role": "ground_autumn",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/forest_leaves_02/forest_leaves_02_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/forest_leaves_02/forest_leaves_02_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/forest_leaves_02/forest_leaves_02_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/forest_leaves_02/forest_leaves_02_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/forest_leaves_02/forest_leaves_02_Displacement_2k.png"
+      },
+      "bytes": 26202484,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "brown_mud_leaves_01",
+      "type": "pbr_texture",
+      "role": "ground_autumn_mud",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/brown_mud_leaves_01/brown_mud_leaves_01_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/brown_mud_leaves_01/brown_mud_leaves_01_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/brown_mud_leaves_01/brown_mud_leaves_01_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/brown_mud_leaves_01/brown_mud_leaves_01_Displacement_2k.png"
+      },
+      "bytes": 50857163,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "lichen_rock",
+      "type": "pbr_texture",
+      "role": "cliff_wet_rock",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/lichen_rock/lichen_rock_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/lichen_rock/lichen_rock_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/lichen_rock/lichen_rock_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/lichen_rock/lichen_rock_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/lichen_rock/lichen_rock_Displacement_2k.png"
+      },
+      "bytes": 55593461,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "aerial_rocks_02",
+      "type": "pbr_texture",
+      "role": "cliff_rock_alt",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/aerial_rocks_02/aerial_rocks_02_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/aerial_rocks_02/aerial_rocks_02_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/aerial_rocks_02/aerial_rocks_02_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/aerial_rocks_02/aerial_rocks_02_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/aerial_rocks_02/aerial_rocks_02_Displacement_2k.png"
+      },
+      "bytes": 22891626,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "mossy_rock",
+      "type": "pbr_texture",
+      "role": "cliff_moss_rock",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/mossy_rock/mossy_rock_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/mossy_rock/mossy_rock_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/mossy_rock/mossy_rock_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/mossy_rock/mossy_rock_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/mossy_rock/mossy_rock_Displacement_2k.png"
+      },
+      "bytes": 26742836,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "stone_wall_04",
+      "type": "pbr_texture",
+      "role": "barrier_stone_wall",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/stone_wall_04/stone_wall_04_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/stone_wall_04/stone_wall_04_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/stone_wall_04/stone_wall_04_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/stone_wall_04/stone_wall_04_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/stone_wall_04/stone_wall_04_Displacement_2k.png"
+      },
+      "bytes": 45918207,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "weathered_planks",
+      "type": "pbr_texture",
+      "role": "barrier_timber",
+      "res": "2k",
+      "source": "polyhaven_cc0",
+      "maps": {
+        "Diffuse": "assets/textures/polyhaven/weathered_planks/weathered_planks_Diffuse_2k.jpg",
+        "nor_gl": "assets/textures/polyhaven/weathered_planks/weathered_planks_nor_gl_2k.png",
+        "Rough": "assets/textures/polyhaven/weathered_planks/weathered_planks_Rough_2k.png",
+        "AO": "assets/textures/polyhaven/weathered_planks/weathered_planks_AO_2k.png",
+        "Displacement": "assets/textures/polyhaven/weathered_planks/weathered_planks_Displacement_2k.png"
+      },
+      "bytes": 46032202,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "Asphalt022",
+      "type": "pbr_texture",
+      "role": "road_asphalt_acg",
+      "res": "2K-JPG",
+      "source": "ambientcg_cc0",
+      "path": "assets/textures/ambientcg/Asphalt022",
+      "bytes": 34465737,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "Gravel022",
+      "type": "pbr_texture",
+      "role": "road_gravel_acg",
+      "res": "2K-JPG",
+      "source": "ambientcg_cc0",
+      "path": "assets/textures/ambientcg/Gravel022",
+      "bytes": 31825997,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "Ground068",
+      "type": "pbr_texture",
+      "role": "cliff_moss_rock_acg",
+      "res": "2K-JPG",
+      "source": "ambientcg_cc0",
+      "path": "assets/textures/ambientcg/Ground068",
+      "bytes": 35228934,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "Snow015",
+      "type": "pbr_texture",
+      "role": "ground_winter_snow_acg",
+      "res": "2K-JPG",
+      "source": "ambientcg_cc0",
+      "path": "assets/textures/ambientcg/Snow015",
+      "bytes": 34444567,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "Grass005",
+      "type": "pbr_texture",
+      "role": "ground_meadow_grass_acg",
+      "res": "2K-JPG",
+      "source": "ambientcg_cc0",
+      "path": "assets/textures/ambientcg/Grass005",
+      "bytes": 39520926,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "CorrugatedSteel009",
+      "type": "pbr_texture",
+      "role": "barrier_steel_acg",
+      "res": "2K-JPG",
+      "source": "ambientcg_cc0",
+      "path": "assets/textures/ambientcg/CorrugatedSteel009",
+      "bytes": 10434213,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "Metal063",
+      "type": "pbr_texture",
+      "role": "barrier_steel_frame_acg",
+      "res": "2K-JPG",
+      "source": "ambientcg_cc0",
+      "path": "assets/textures/ambientcg/Metal063",
+      "bytes": 18355643,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "fir_sapling_medium",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "CONIFER",
+      "notes": "8.5 m medium conifer",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/fir_sapling_medium/fir_sapling_medium_2k.gltf",
+      "bytes": 87511667,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "tree_small_02",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "BROADLEAF",
+      "notes": "Apply seasonal tint shader",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/tree_small_02/tree_small_02_2k.gltf",
+      "bytes": 115328490,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "jacaranda_tree",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "BROADLEAF_SPRING_HERO",
+      "notes": "Spring hero broadleaf",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/jacaranda_tree/jacaranda_tree_2k.gltf",
+      "bytes": 229608704,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "island_tree_02",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "COASTAL_BROADLEAF",
+      "notes": "Re-tagged OUT of CONIFER per Rule 6",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/island_tree_02/island_tree_02_2k.gltf",
+      "bytes": 59188881,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "quiver_tree_01",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "ARID_SUCCULENT",
+      "notes": "Moved OUT of temperate BROADLEAF per Rule 6",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/quiver_tree_01/quiver_tree_01_2k.gltf",
+      "bytes": 21560536,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "rock_moss_set_01",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "BOULDER",
+      "notes": "Hero roadside boulder (LOD in Phase 4)",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/rock_moss_set_01/rock_moss_set_01_2k.gltf",
+      "bytes": 3260566,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "rock_moss_set_02",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "BOULDER",
+      "notes": "Hero roadside boulder (LOD in Phase 4)",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/rock_moss_set_02/rock_moss_set_02_2k.gltf",
+      "bytes": 3581402,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "rock_face_01",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "CLIFF",
+      "notes": "Uphill cliff outcrop",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/rock_face_01/rock_face_01_2k.gltf",
+      "bytes": 10209699,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "boulder_01",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "BOULDER",
+      "notes": "Roadside boulder",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/boulder_01/boulder_01_2k.gltf",
+      "bytes": 13536339,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "fern_02",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "UNDERSTORY_FERN",
+      "notes": "Lush wet cliff/forest fern",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/fern_02/fern_02_2k.gltf",
+      "bytes": 3393249,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "shrub_03",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "UNDERSTORY_SHRUB",
+      "notes": "Forest edge shrub",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/shrub_03/shrub_03_2k.gltf",
+      "bytes": 4497722,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "shrub_04",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "UNDERSTORY_SHRUB",
+      "notes": "Forest edge shrub",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/shrub_04/shrub_04_2k.gltf",
+      "bytes": 4388549,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "grass_medium_02",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "UNDERSTORY_GRASS",
+      "notes": "Tall meadow grass",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/grass_medium_02/grass_medium_02_2k.gltf",
+      "bytes": 1789378,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "flower_gazania",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "UNDERSTORY_FLOWER",
+      "notes": "Wildflower carpet",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/flower_gazania/flower_gazania_2k.gltf",
+      "bytes": 7476610,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "wooden_picnic_table",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "CAFE_PROP",
+      "notes": "Alpine Timber Cafe prop",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/wooden_picnic_table/wooden_picnic_table_2k.gltf",
+      "bytes": 17643421,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "standing_chalkboard_01",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "CAFE_PROP",
+      "notes": "Menu sign prop",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/standing_chalkboard_01/standing_chalkboard_01_2k.gltf",
+      "bytes": 9522324,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "wooden_lantern_01",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "CAFE_PROP",
+      "notes": "Glowing cafe/deck lantern",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/wooden_lantern_01/wooden_lantern_01_2k.gltf",
+      "bytes": 13994569,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "wooden_table_02",
+      "type": "model_gltf",
+      "res": "2k",
+      "tag": "CAFE_PROP",
+      "notes": "Porch table prop",
+      "source": "polyhaven_cc0",
+      "path": "assets/models/wooden_table_02/wooden_table_02_2k.gltf",
+      "bytes": 1947931,
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "bmw_m3_e92.glb",
+      "category": "hero_vehicle",
+      "expected_bytes": 37866508,
+      "status": "MANUAL_REQUIRED",
+      "reason": "Copy read-only from /storage/emulated/0/Download/Hope/h/ or download manually (Sketchfab requires login). Zero placeholder cars allowed."
+    },
+    {
+      "id": "bmw_s65_v8_dyno_stems",
+      "category": "audio_stems",
+      "status": "MANUAL_REQUIRED",
+      "reason": "Freesound/Sonniss GDC dyno sweep stems (ACC/DCC) for Phase 6."
+    }
+  ]
+}

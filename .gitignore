@@ -1,0 +1,24 @@
+# Godot 4 cache & local editor data
+.godot/
+*.import.tmp
+*.tmp
+
+# Raw downloaded CC0 assets (managed by tools/download_assets.py; manifest IS tracked)
+assets/hdri/
+assets/textures/
+assets/models/
+assets/_tmp/
+assets/.gdignore
+
+# Exports & archives (Clean Root Rule)
+*.zip
+*.apk
+*.aab
+*.pck
+build/
+export/
+
+# OS / Python
+__pycache__/
+*.pyc
+.DS_Store

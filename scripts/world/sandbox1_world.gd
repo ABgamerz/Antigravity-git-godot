@@ -24,6 +24,10 @@ var _delin_white_mat: StandardMaterial3D
 var _rail_mat: StandardMaterial3D
 var _wood_mat: StandardMaterial3D
 var _stone_mat: StandardMaterial3D
+var _post_mesh: ArrayMesh
+var _rail_mesh: ArrayMesh
+var _wood_mesh: ArrayMesh
+var _stone_mesh: ArrayMesh
 var _world_root: Node3D
 var _chunks_root: Node3D
 var _roads_root: Node3D
@@ -100,6 +104,10 @@ func _init_materials() -> void:
 	_rail_mat = _make_mat(Color(0.62, 0.65, 0.68), 0.44, 0.78, Color.BLACK, 0.0)
 	_wood_mat = _make_mat(Color(0.28, 0.21, 0.15), 0.90, 0.0, Color.BLACK, 0.0)
 	_stone_mat = _make_mat(Color(0.36, 0.35, 0.33), 0.94, 0.0, Color.BLACK, 0.0)
+	_post_mesh = BarrierMeshFactory.create_delineator_post_mesh()
+	_rail_mesh = BarrierMeshFactory.create_wbeam_guardrail_mesh(BarrierBuilder.BARRIER_SEGMENT_M)
+	_wood_mesh = BarrierMeshFactory.create_open_wood_fence_mesh(BarrierBuilder.BARRIER_SEGMENT_M)
+	_stone_mesh = BarrierMeshFactory.create_tapered_stone_wall_mesh(BarrierBuilder.BARRIER_SEGMENT_M)
 
 
 func _make_mat(albedo: Color, rough: float, metal: float, em: Color, em_mult: float) -> StandardMaterial3D:
@@ -278,18 +286,9 @@ func _queue_collar_and_barriers(ccx: int, ccz: int, collar_key: String, s_base: 
 		_barriers_root.get_child(i).queue_free()
 	var data := BarrierBuilder.build_delineators_and_barriers(maxf(0.0, s_base - 128.0), s_base + 768.0, spine, seed_v)
 	_last_metal_ratio = float(data["metal_ratio"])
-	var post_mesh := _box(0.10, 0.90, 0.06)
-	var rail_mesh := _box(0.14, 0.34, 4.0)
-	var stone_mesh := _box(0.45, 0.72, 4.0)
-	var wood_mesh := _box(0.12, 0.14, 4.0)
-	for pair in [["amber", post_mesh, _delin_amber_mat], ["white", post_mesh, _delin_white_mat], ["rail", rail_mesh, _rail_mat], ["wood", wood_mesh, _wood_mat], ["stone", stone_mesh, _stone_mat]]:
+	for pair in [["amber", _post_mesh, _delin_amber_mat], ["white", _post_mesh, _delin_white_mat], ["rail", _rail_mesh, _rail_mat], ["wood", _wood_mesh, _wood_mat], ["stone", _stone_mesh, _stone_mat]]:
 		var arr: Array[Transform3D] = data[pair[0]]
 		if not arr.is_empty():
 			var mmi := BarrierBuilder.create_multimesh_node(pair[1], arr, pair[2], "MM_" + String(pair[0]))
 			mmi.position = -floating_origin.cumulative_offset
 			_barriers_root.add_child(mmi)
-
-func _box(sx: float, sy: float, sz: float) -> BoxMesh:
-	var b := BoxMesh.new()
-	b.size = Vector3(sx, sy, sz)
-	return b
